@@ -1,8 +1,8 @@
 export type Lang = 'en' | 'ru' | 'uz';
 export const langs: { code: Lang; label: string; path: string; locale: string }[] = [
   { code: 'en', label: 'EN', path: '/', locale: 'en_US' },
-  { code: 'ru', label: 'RU', path: '/ru/', locale: 'ru_RU' },
-  { code: 'uz', label: 'UZ', path: '/uz/', locale: 'uz_UZ' },
+  { code: 'ru', label: 'RU', path: '/ru', locale: 'ru_RU' },
+  { code: 'uz', label: 'UZ', path: '/uz', locale: 'uz_UZ' },
 ];
 export interface Dict {
   title: string; description: string;
