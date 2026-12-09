@@ -1,0 +1,31 @@
+---
+/** Mehmonly room-grid illustration (concept, sample data). */
+import type { Dict } from '../i18n';
+interface Props { class?: string; t: Dict['board'] }
+const { class: cls = '', t } = Astro.props;
+const days = [9, 10, 11, 12, 13, 14, 15, 16];
+const rooms = ['101', '102', '103', '201', '204', '205'];
+const res = [
+  { r: 2, c: '2/5', n: 'Aliyev' }, { r: 2, c: '6/9', n: 'A. Kim', k: 'blue' },
+  { r: 3, c: '3/7', n: 'Karimova' }, { r: 4, c: '2/4', n: 'Day use', k: 'amber' },
+  { r: 4, c: '5/9', n: 'S. Lee' }, { r: 5, c: '2/6', n: 'M. Saidov', k: 'blue' },
+  { r: 5, c: '7/10', n: t.guest }, { r: 6, c: '4/8', n: 'Booking', k: 'amber' },
+  { r: 7, c: '2/5', n: 'R. Akmal', k: 'grey' }, { r: 7, c: '6/10', n: 'O. Park' },
+];
+---
+<div class:list={['board', cls]} aria-hidden="true">
+  <div class="board-top"><strong>mehmonly.</strong><span>{t.title}</span><span class="lights"><i></i><i></i><i></i></span></div>
+  <div class="board-body">
+    <div class="sidebar"><span>{t.today}</span><span class="active">{t.rooms}</span><span>{t.guests}</span><span>{t.payments}</span><span>{t.settings}</span></div>
+    <div class="cal">
+      <div class="cal-head">{t.month} <span>{t.today}</span></div>
+      <div class="cal-grid">
+        <span></span>
+        {days.map((d) => <span class="day">{d}</span>)}
+        {rooms.map((n, i) => <span class="room" style={`grid-row:${i + 2};grid-column:1`}>{n}</span>)}
+        <div class="today"></div>
+        {res.map((x) => <div class:list={['res', x.k]} style={`grid-row:${x.r};grid-column:${x.c}`}>{x.n}</div>)}
+      </div>
+    </div>
+  </div>
+</div>

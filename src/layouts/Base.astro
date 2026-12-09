@@ -1,0 +1,50 @@
+---
+import '../styles/global.css';
+import { langs, type Lang } from '../i18n';
+interface Props { title: string; description: string; lang: Lang }
+const { title, description, lang } = Astro.props;
+const cur = langs.find((l) => l.code === lang)!;
+const canonical = new URL(cur.path, Astro.site);
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#151514" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  {langs.map((l) => <link rel="alternate" hreflang={l.code} href={new URL(l.path, Astro.site)} />)}
+  <link rel="alternate" hreflang="x-default" href={new URL('/', Astro.site)} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content={cur.locale} />
+  <meta property="og:site_name" content="AZICS" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <slot />
+  <script>
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const bar = document.querySelector<HTMLElement>('.progress');
+    const progress = () => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      if (bar) bar.style.width = (max > 0 ? (scrollY / max) * 100 : 0) + '%';
+    };
+    addEventListener('scroll', progress, { passive: true });
+    addEventListener('resize', progress);
+    progress();
+    if (!reduced && 'IntersectionObserver' in window) {
+      document.body.classList.add('motion');
+      const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('seen'); io.unobserve(e.target); }
+      }), { threshold: 0.08 });
+      document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+    }
+  </script>
+</body>
+</html>

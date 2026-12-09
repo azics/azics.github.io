@@ -1,0 +1,7 @@
+---
+/** External link button: opens in a new tab. */
+import Arrow from './Arrow.astro';
+interface Props { href: string; class?: string }
+const { href, class: cls = 'btn' } = Astro.props;
+---
+<a class={cls} href={href} target="_blank" rel="noopener"><slot /> <Arrow /></a>

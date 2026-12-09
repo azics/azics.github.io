@@ -1,0 +1,8 @@
+---
+/** Line arrow icon (SVG, not a text glyph). dir: 'out' = up-right, 'down'. */
+interface Props { dir?: 'out' | 'down' }
+const { dir = 'out' } = Astro.props;
+---
+<svg class="arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+  {dir === 'out' ? <path d="M4 12 12 4M5.5 4H12v6.5" /> : <path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" />}
+</svg>
