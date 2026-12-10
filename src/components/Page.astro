@@ -1,0 +1,234 @@
+---
+import Base from '../layouts/Base.astro';
+import Board from './Board.astro';
+import Ext from './Ext.astro';
+import Arrow from './Arrow.astro';
+import { links } from '../data/site';
+import { dicts, langs, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = dicts[lang];
+const m = t.prod.mehmonly, l = t.prod.lnkr, p = t.prod.pulify;
+---
+<Base title={t.title} description={t.description} lang={lang}>
+<header class="top">
+  <nav class="wrap nav" aria-label={t.nav.aria}>
+    <a class="brand" href="#home" aria-label={t.nav.home}>azics<i>.</i></a>
+    <div class="navlinks">
+      <a href="#products">{t.nav.products}</a><a href="#services">{t.nav.services}</a><a href="#how">{t.nav.how}</a><a href="#about">{t.nav.about}</a><a href="#faq">{t.nav.faq}</a>
+    </div>
+    <div class="navright">
+      <div class="langs" role="group" aria-label={t.nav.langAria}>{langs.map((l) => <a href={l.path} hreflang={l.code} lang={l.code} aria-current={l.code === lang ? 'page' : undefined}>{l.label}</a>)}</div>
+      <Ext href={links.telegram} class="btn small">{t.nav.message}</Ext>
+    </div>
+  </nav>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">{t.hero.eyebrow}</div>
+        <h1>{t.hero.h1[0]}<br />{t.hero.h1[1]}<br /><em>{t.hero.h1[2]}<br />{t.hero.h1[3]}</em></h1>
+        <p class="hero-copy">{t.hero.copy}</p>
+        <div class="actions">
+          <a class="btn gold" href="#products">{t.hero.products} <Arrow dir="down" /></a>
+          <a class="btn" href="#services">{t.hero.services} <Arrow dir="down" /></a>
+        </div>
+        <a class="textlink hero-contact" href={links.telegram} target="_blank" rel="noopener">{t.hero.telegram} <Arrow /></a>
+      </div>
+      <div class="hero-art" role="img" aria-label={t.hero.artAria}>
+        <div class="orbit"></div>
+        <div class="art-label mono">{t.hero.artLabel[0]}<br />{t.hero.artLabel[1]}</div>
+        <Board class="hero-board" t={t.board} />
+        <div class="keycard" aria-hidden="true">
+          <div class="micro">mehmonly. / guest access</div>
+          <div class="cardbottom">
+            <div><div class="micro">room</div><div class="roomnum">204</div></div>
+            <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 11a6 6 0 1 0 8 8l8-8-3-3-3 3-3-3-3 3" /><circle cx="9" cy="15" r="1.5" /></svg>
+          </div>
+        </div>
+        <div class="art-foot mono">{t.hero.artFoot}</div>
+      </div>
+    </div>
+    <div class="statusbar">
+      <div><span class="dot"></span><b>{t.status.made}</b></div>
+      <div><b>01</b> {t.status.founder}</div>
+      <div><b>03</b> {t.status.products}</div>
+    </div>
+  </div>
+</section>
+
+<section class="section product-section" id="products">
+  <div class="wrap">
+    <div class="eyebrow">{t.prod.eyebrow}</div>
+    <div class="section-head">
+      <h2>{t.prod.h2[0]}<br />{t.prod.h2[1]}</h2>
+      <p>{t.prod.lead}</p>
+    </div>
+
+    <article class="product featured reveal">
+      <div class="product-copy">
+        <div class="index">{m.idx}</div>
+        <h3>mehmonly.</h3>
+        <p>{m.text}</p>
+        <div class="chips">{m.chips.map((c) => <span class="chip">{c}</span>)}</div>
+        <Ext href={links.mehmonlyDemo} class="btn light">{m.cta}</Ext>
+        <div class="product-meta">{m.meta}</div>
+      </div>
+      <div class="featured-art">
+        <div class="feature-label mono"><span>{m.label[0]}</span><span>{m.label[1]}</span></div>
+        <Board t={t.board} />
+      </div>
+    </article>
+
+    <div class="product-pair">
+      <article class="product lnkr reveal">
+        <div class="product-copy">
+          <div class="index">{l.idx}</div>
+          <h3>lnkr<span style="color:#7456b6">.</span></h3>
+          <p>{l.text}</p>
+          <div class="chips">{l.chips.map((c) => <span class="chip">{c}</span>)}</div>
+          <Ext href={links.lnkr}>{l.cta}</Ext>
+        </div>
+        <div class="product-visual link-art" role="img" aria-label={l.aria}>
+          <div class="profile"><div class="avatar">A.</div><strong>{l.biz}</strong><small>lnkr.uz/yourname</small>{l.links.map((x) => <div class="fake-link">{x}</div>)}</div>
+          <div class="analytics"><div class="micro">{l.clicks}</div><b>{lang === 'en' ? '1,248' : '1 248'}</b><div class="bars"><i style="height:30%"></i><i style="height:45%"></i><i style="height:33%"></i><i style="height:66%"></i><i style="height:48%"></i><i style="height:85%"></i><i style="height:100%"></i></div></div>
+        </div>
+      </article>
+
+      <article class="product pulify reveal">
+        <div class="product-copy">
+          <div class="index">{p.idx}</div>
+          <h3>pulify<span style="color:#4d925f">.</span></h3>
+          <p>{p.text}</p>
+          <div class="chips">{p.chips.map((c) => <span class="chip">{c}</span>)}</div>
+          <Ext href={links.pulifyBot}>{p.cta}</Ext>
+        </div>
+        <div class="product-visual money-art" role="img" aria-label={p.aria}>
+          <div class="chat"><div class="chat-header"><i>p.</i> Pulify <span style="margin-left:auto;font-size:9px;color:#63816a">{p.bot}</span></div><div class="chat-bubble">{p.wallet}<span>{p.available}</span><b>{p.balance}</b></div><div class="chat-bubble">{p.added}<span>{p.cat}</span></div><div class="chat-actions">{p.actions.map((a) => <i>{a}</i>)}</div></div>
+        </div>
+      </article>
+    </div>
+
+    <article class="product soon reveal">
+      <div>
+        <div class="index">{t.prod.soon.idx}</div>
+        <h3>{t.prod.soon.title}</h3>
+        <p>{t.prod.soon.text}</p>
+      </div>
+      <Ext href={links.telegram}>{t.prod.soon.cta}</Ext>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="eyebrow">{t.svc.eyebrow}</div>
+    <div class="section-head">
+      <h2>{t.svc.h2[0]}<br />{t.svc.h2[1]}</h2>
+      <p>{t.svc.lead}</p>
+    </div>
+    <div class="services-grid reveal">
+      {t.svc.items.map((s, i) => (
+        <article class="service">
+          <div class="index">{s.idx}</div>
+          {i === 0 && (
+            <div class="motif m-web" aria-hidden="true">
+              <div class="bar"><i></i><i></i><i></i><span></span></div>
+              <div class="panes"><div class="side"><b></b><b></b><b></b><b></b></div><div class="main"><u><s style="height:40%"></s></u><u><s style="height:75%"></s></u><u><s style="height:55%"></s></u></div></div>
+            </div>
+          )}
+          {i === 1 && (
+            <div class="motif m-pay" aria-hidden="true">
+              <div class="card"><span>CARD</span><em>**** 4021</em></div>
+              <div class="flow"></div>
+              <div class="ok"><b>{t.svc.paid}</b>{t.svc.amount}</div>
+            </div>
+          )}
+          {i === 2 && (
+            <div class="motif m-ai" aria-hidden="true">
+              <span class="node">{t.svc.req}</span><span class="link"></span><span class="node core">{t.svc.agent}</span><span class="link"></span><span class="node">CRM</span>
+            </div>
+          )}
+          {i === 3 && (
+            <div class="motif m-api" aria-hidden="true">
+              <svg viewBox="0 0 200 96" preserveAspectRatio="none" fill="none"><path d="M100 48 L34 22 M100 48 L166 22 M100 48 L34 76 M100 48 L166 76" stroke="#5a5a52" stroke-dasharray="3 3" /><circle cx="100" cy="48" r="7" stroke="#e3af00" /><circle cx="100" cy="48" r="2.5" fill="#e3af00" /></svg>
+              <span class="tag" style="left:8%;top:14%">CRM</span><span class="tag" style="right:8%;top:14%">ERP</span><span class="tag" style="left:8%;bottom:14%">1C</span><span class="tag" style="right:8%;bottom:14%">API</span>
+            </div>
+          )}
+          <h3>{s.title}</h3>
+          <p>{s.text}</p>
+        </article>
+      ))}
+    </div>
+    <div class="services-foot">
+      <p>{t.svc.foot}</p>
+      <Ext href={links.telegram} class="btn gold">{t.svc.cta}</Ext>
+    </div>
+    <div class="subdomain"><code>project55.azics.uz</code><span>{t.svc.sub}</span></div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="eyebrow">{t.how.eyebrow}</div>
+    <div class="section-head">
+      <h2>{t.how.h2}</h2>
+      <p>{t.how.lead}</p>
+    </div>
+    <div class="how-grid reveal">
+      {t.how.steps.map((s) => <article class="step"><div class="index">{s.idx}</div><h3>{s.title}</h3><p>{s.text}</p></article>)}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap founder">
+    <div class="reveal">
+      <div class="eyebrow">{t.about.eyebrow}</div>
+      <h2>{t.about.h2[0]}<br />{t.about.h2[1]}</h2>
+      <p>{t.about.text}</p>
+    </div>
+    <div class="path reveal">
+      {t.about.path.map((x) => <div class="path-item"><strong>{x.title}</strong><p>{x.text}</p></div>)}
+    </div>
+  </div>
+</section>
+
+<section class="consult" id="contact">
+  <div class="wrap consult-grid">
+    <div>
+      <div class="eyebrow">{t.consult.eyebrow}</div>
+      <h2>{t.consult.h2}</h2>
+      <p>{t.consult.text}</p>
+    </div>
+    <Ext href={links.telegram}>{t.consult.cta}</Ext>
+  </div>
+</section>
+
+<section class="section faq" id="faq">
+  <div class="wrap faq-grid">
+    <div><div class="eyebrow">{t.faq.eyebrow}</div><h2>{t.faq.h2[0]}<br />{t.faq.h2[1]}</h2></div>
+    <div class="questions">
+      {t.faq.items.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div><div class="eyebrow">{t.footer.eyebrow}</div><h2>{t.footer.h2}</h2><p>{t.footer.who}</p></div>
+      <Ext href={links.telegram} class="btn gold">Telegram</Ext>
+    </div>
+    <div class="footer-bottom">
+      <a href="#home" class="brand">azics<i>.</i></a>
+      <span>© {new Date().getFullYear()} AZICS · {t.footer.copy}</span>
+    </div>
+  </div>
+</footer>
+</Base>
