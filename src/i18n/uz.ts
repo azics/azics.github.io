@@ -1,9 +1,9 @@
 import type { Dict } from './types';
 export const uz: Dict = {
-  title: 'AZICS — kamroq rutina, ko‘proq ish.',
+  title: 'AZICS — kamroq tashvish, ko‘proq ish.',
   description: 'AZICS — O‘zbekistondagi biznes uchun mustaqil onlayn xizmatlar va buyurtma asosida dasturlash. Mehmonly, lnkr, Pulify. Azamat, Toshkent.',
   nav: { aria: 'Asosiy navigatsiya', home: 'AZICS — bosh sahifa', products: 'Mahsulotlar', services: 'Dasturlash', how: 'Qanday ishlayman', about: 'Men haqimda', faq: 'FAQ', message: 'Yozish', langAria: 'Til' },
-  hero: { eyebrow: 'Mustaqil mahsulotlar · Toshkent, UZ', h1: ['Kamroq', 'rutina.', 'Ko‘proq', 'ish.'], copy: 'Men Azamatman. Avval mehmonxona sohasida ishlaganman, hozir dasturiy ta’minot muhandisiman. O‘zbekistondagi biznes uchun o‘z onlayn xizmatlarimni yarataman va tizimlar ishlab chiqaman — g‘oyadan ishga tushirishgacha, o‘zim.', products: 'Mahsulotlar', services: 'Buyurtma asosida', telegram: 'Telegramda yozish', artAria: 'Mehmonly xonalar jadvali va mehmonxona kalit-kartasi tasviri', artLabel: ['FIG. 01 / MEHMONLY', 'INTERFEYS · KONSEPT'], artFoot: '01 — VA’DA EMAS, MAHSULOT' },
+  hero: { eyebrow: 'Mustaqil mahsulotlar · Toshkent, UZ', h1: ['Kamroq', 'tashvish.', 'Ko‘proq', 'ish.'], copy: 'Men Azamatman. Avval mehmonxona sohasida ishlaganman, hozir dasturiy ta’minot muhandisiman. O‘zbekistondagi biznes uchun o‘z onlayn xizmatlarimni yarataman va tizimlar ishlab chiqaman — g‘oyadan ishga tushirishgacha, o‘zim.', products: 'Mahsulotlar', services: 'Buyurtma asosida', telegram: 'Telegramda yozish', artAria: 'Mehmonly xonalar jadvali va mehmonxona kalit-kartasi tasviri', artLabel: ['FIG. 01 / MEHMONLY', 'INTERFEYS · KONSEPT'], artFoot: '01 — VA’DA EMAS, MAHSULOT' },
   status: { made: 'O‘zbekistonda yaratilgan', founder: 'asoschi / to‘g‘ridan-to‘g‘ri aloqa', products: 'mahsulot / 01 rejada' },
   board: { title: 'Xonalar jadvali', today: 'Bugun', rooms: 'Jadval', guests: 'Mehmonlar', payments: 'To‘lovlar', settings: 'Sozlamalar', month: 'Dekabr', guest: 'Mehmon' },
   prod: {
@@ -35,11 +35,11 @@ export const uz: Dict = {
     { title: 'Ucellda muhandis', text: 'Telekom sohasida korporativ tizimlar bilan ishlayman.' },
     { title: 'AZICS / mustaqil mahsulotlar', text: 'O‘z xizmatlarimni loyihalayman, ishlab chiqaman va qo‘llab-quvvatlayman.' },
   ] },
-  consult: { eyebrow: '05 / Vazifa bormi?', h2: 'Keling, birga ko‘ramiz.', text: 'Bepul maslahat: biznesingiz, rutina yoki muammongiz haqida aytib bering. Mahsulotlarimdan biri mos keladimi, sizga maxsus dasturlash kerakmi yoki boshqa yechim yaxshiroqmi — muhokama qilamiz.', cta: 'Telegramda muhokama qilish' },
+  consult: { eyebrow: '05 / Vazifa bormi?', h2: 'Keling, birga ko‘ramiz.', text: 'Bepul maslahat: biznesingiz, takroriy ishlar yoki muammongiz haqida aytib bering. Mahsulotlarimdan biri mos keladimi, sizga maxsus dasturlash kerakmi yoki boshqa yechim yaxshiroqmi — muhokama qilamiz.', cta: 'Telegramda muhokama qilish' },
   faq: { eyebrow: '06 / Savollar', h2: ['Qisqa', 'va aniq.'], items: [
     { q: 'Mehmonly haqiqatan ham bepulmi?', a: 'Ha, joriy tarif bo‘yicha 10 tagacha xonali obyektlar uchun asosiy reja bepul. Pullik imkoniyatlar shartlarini mahsulot saytida aniqlang.' },
     { q: 'Ro‘yxatdan o‘tmasdan ko‘rsa bo‘ladimi?', a: 'Ha. Mehmonly saytida xonalar jadvalini to‘g‘ridan-to‘g‘ri sahifada sinab ko‘rish mumkin, ro‘yxatdan o‘tish shart emas.' },
-    { q: 'Xizmatlaringiz kim uchun?', a: 'Kichik mehmonxonalar, mehmon uylari, xostellar, tadbirkorlar va kundalik rutinani kamaytirishni istagan har bir kishi uchun.' },
+    { q: 'Xizmatlaringiz kim uchun?', a: 'Kichik mehmonxonalar, mehmon uylari, xostellar, tadbirkorlar va kundalik takroriy ishlarni kamaytirishni istagan har bir kishi uchun.' },
     { q: 'Buyurtma asosida loyihalar qilasizmi?', a: 'Ha: veb-tizimlar, onlayn to‘lovlar, Telegram-botlar, avtomatlashtirish va integratsiyalar. Vazifangiz haqida Telegramda yozing, men uni ola olamanmi — ochiq aytaman. Mijoz loyihalari AZICSning alohida subdomenlarida joylashadi.' },
     { q: 'Siz bilan qanday bog‘lanish mumkin?', a: 'Telegramda to‘g‘ridan-to‘g‘ri yozing. Birinchi maslahat bepul; vazifaning qisqacha tavsifidan boshlash kifoya.' },
   ] },
