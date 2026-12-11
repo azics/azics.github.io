@@ -3,7 +3,7 @@ export const uz: Dict = {
   title: 'AZICS — kamroq tashvish, ko‘proq ish.',
   description: 'AZICS — O‘zbekistondagi biznes uchun mustaqil onlayn xizmatlar va buyurtma asosida dasturlash. Mehmonly, lnkr, Pulify. Azamat, Toshkent.',
   nav: { aria: 'Asosiy navigatsiya', home: 'AZICS — bosh sahifa', products: 'Mahsulotlar', services: 'Dasturlash', how: 'Qanday ishlayman', about: 'Men haqimda', faq: 'FAQ', message: 'Yozish', langAria: 'Til' },
-  hero: { eyebrow: 'Mustaqil mahsulotlar · Toshkent, UZ', h1: ['Kamroq', 'tashvish.', 'Ko‘proq', 'ish.'], copy: 'Men Azamatman. Avval mehmonxona sohasida ishlaganman, hozir dasturiy ta’minot muhandisiman. O‘zbekistondagi biznes uchun o‘z onlayn xizmatlarimni yarataman va tizimlar ishlab chiqaman — g‘oyadan ishga tushirishgacha, o‘zim.', products: 'Mahsulotlar', services: 'Buyurtma asosida', telegram: 'Telegramda yozish', artAria: 'Mehmonly xonalar jadvali va mehmonxona kalit-kartasi tasviri', artLabel: ['FIG. 01 / MEHMONLY', 'INTERFEYS · KONSEPT'], artFoot: '01 — VA’DA EMAS, MAHSULOT' },
+  hero: { eyebrow: 'Mustaqil mahsulotlar · Toshkent, UZ', h1: ['Kamroq', 'tashvish.', 'Ko‘proq', 'ish.'], copy: 'Men Azamatman. Avval mehmonxona sohasida ishlaganman, hozir 6 yildan ortiq tajribaga ega dasturiy ta’minot muhandisiman. O‘zbekistondagi biznes uchun o‘z onlayn xizmatlarimni yarataman va tizimlar ishlab chiqaman — g‘oyadan ishga tushirishgacha, o‘zim.', products: 'Mahsulotlar', services: 'Buyurtma asosida', telegram: 'Telegramda yozish', artAria: 'Mehmonly xonalar jadvali va mehmonxona kalit-kartasi tasviri', artLabel: ['FIG. 01 / MEHMONLY', 'INTERFEYS · KONSEPT'], artFoot: '01 — VA’DA EMAS, MAHSULOT' },
   status: { made: 'O‘zbekistonda yaratilgan', founder: 'asoschi / to‘g‘ridan-to‘g‘ri aloqa', products: 'mahsulot / 01 rejada' },
   board: { title: 'Xonalar jadvali', today: 'Bugun', rooms: 'Jadval', guests: 'Mehmonlar', payments: 'To‘lovlar', settings: 'Sozlamalar', month: 'Dekabr', guest: 'Mehmon' },
   prod: {
@@ -29,7 +29,7 @@ export const uz: Dict = {
     { idx: '02 / SINAB KO‘RING', title: 'Avval mahsulot.', text: 'Mehmonlyni ro‘yxatdan o‘tmasdan sinab ko‘ring va sizga mosligini hal qiling.' },
     { idx: '03 / ASOSIYSI', title: 'Soddalik muhimroq.', text: 'Mahsulotlarni o‘zim ishlab chiqaman, qo‘llab-quvvatlayman va yaxshilayman. Fikr-mulohazalarni tinglayman.' },
   ] },
-  about: { eyebrow: '04 / AZICS ortida kim', h2: ['Azamat.', 'Mehmonxonachi, keyin muhandis.'], text: 'Men biznes muammolarini stol ortida o‘ylab topmayman. Avval ularni mehmonxona biznesida o‘zim hal qilganman, keyin ular uchun dasturiy yechimlar yarata boshladim. Bugun muhandislik tajribasini mustaqil ishlab chiqish bilan birlashtiraman.', path: [
+  about: { eyebrow: '04 / AZICS ortida kim', h2: ['Azamat.', 'Mehmonxonachi, keyin muhandis.'], text: 'Men biznes muammolarini stol ortida o‘ylab topmayman. Avval ularni mehmonxona biznesida o‘zim hal qilganman, keyin ular uchun dasturiy yechimlar yarata boshladim. Bugun 6 yildan ortiq muhandislik tajribasini mustaqil ishlab chiqish bilan birlashtiraman.', path: [
     { title: '30 o‘rinli xostel', text: 'Toshkent aeroporti yaqinidagi xostelning hammuassisi va boshqaruvchisi.' },
     { title: 'Mehmonxona va dala hovlilar', text: 'Taxminan 60 xonali mehmonxona va shahar tashqarisidagi obyektlarni boshqarganman.' },
     { title: 'Ucellda muhandis', text: 'Telekom sohasida korporativ tizimlar bilan ishlayman.' },

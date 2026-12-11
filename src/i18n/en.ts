@@ -3,7 +3,7 @@ export const en: Dict = {
   title: 'AZICS — less routine, more done.',
   description: 'AZICS — independent software products and custom development for businesses in Uzbekistan. Mehmonly, lnkr, Pulify. Built by Azamat in Tashkent.',
   nav: { aria: 'Main navigation', home: 'AZICS home', products: 'Products', services: 'Development', how: 'How I work', about: 'About', faq: 'FAQ', message: 'Message me', langAria: 'Language' },
-  hero: { eyebrow: 'Independent products · Tashkent, UZ', h1: ['Less', 'routine.', 'More', 'done.'], copy: "I'm Azamat. A former hotelier, now a software engineer. I build my own online products and custom systems for businesses in Uzbekistan, on my own, from idea to launch.", products: 'Products', services: 'Custom development', telegram: 'Message me on Telegram', artAria: 'Illustration of the Mehmonly room grid and a hotel key card', artLabel: ['FIG. 01 / MEHMONLY', 'INTERFACE · CONCEPT'], artFoot: '01 — A PRODUCT, NOT A PROMISE' },
+  hero: { eyebrow: 'Independent products · Tashkent, UZ', h1: ['Less', 'routine.', 'More', 'done.'], copy: "I'm Azamat. A former hotelier, now a software engineer with 6+ years of experience. I build my own online products and custom systems for businesses in Uzbekistan, on my own, from idea to launch.", products: 'Products', services: 'Custom development', telegram: 'Message me on Telegram', artAria: 'Illustration of the Mehmonly room grid and a hotel key card', artLabel: ['FIG. 01 / MEHMONLY', 'INTERFACE · CONCEPT'], artFoot: '01 — A PRODUCT, NOT A PROMISE' },
   status: { made: 'Made in Uzbekistan', founder: 'founder / direct contact', products: 'products / 01 in progress' },
   board: { title: 'Room grid', today: 'Today', rooms: 'Rooms', guests: 'Guests', payments: 'Payments', settings: 'Settings', month: 'December', guest: 'Guest' },
   prod: {
@@ -29,7 +29,7 @@ export const en: Dict = {
     { idx: '02 / TRY IT', title: 'Product first.', text: 'Try Mehmonly without signing up and decide if it fits your business.' },
     { idx: '03 / TO THE POINT', title: 'Simple wins.', text: 'I build, support and improve the products myself, and I listen to feedback.' },
   ] },
-  about: { eyebrow: '04 / Behind AZICS', h2: ['Azamat.', 'Hotelier, then engineer.'], text: "I don't invent business problems at a desk. I solved them first in the hotel business, then started building software for them. Today I combine engineering experience with independent product work.", path: [
+  about: { eyebrow: '04 / Behind AZICS', h2: ['Azamat.', 'Hotelier, then engineer.'], text: "I don't invent business problems at a desk. I solved them first in the hotel business, then started building software for them. Today I combine 6+ years of engineering experience with independent product work.", path: [
     { title: '30-bed hostel', text: 'Co-founded and ran a hostel near Tashkent airport.' },
     { title: 'Hotel and country houses', text: 'Managed a hotel of about 60 rooms and countryside properties.' },
     { title: 'Engineer at Ucell', text: 'Working with enterprise systems in telecom.' },
