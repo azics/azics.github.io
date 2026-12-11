@@ -15,7 +15,6 @@ export interface Dict {
     mehmonly: { idx: string; text: string; chips: string[]; cta: string; meta: string; label: [string, string] };
     lnkr: { idx: string; text: string; chips: string[]; cta: string; aria: string; biz: string; links: [string, string, string]; clicks: string };
     pulify: { idx: string; text: string; chips: string[]; cta: string; aria: string; bot: string; wallet: string; available: string; balance: string; added: string; cat: string; actions: [string, string, string] };
-    soon: { idx: string; title: string; text: string; cta: string };
   };
   svc: { eyebrow: string; h2: [string, string]; lead: string; items: { idx: string; title: string; text: string }[]; paid: string; amount: string; req: string; agent: string; foot: string; cta: string; sub: string };
   how: { eyebrow: string; h2: string; lead: string; steps: { idx: string; title: string; text: string }[] };

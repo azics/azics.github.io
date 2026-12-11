@@ -1,17 +1,16 @@
 import type { Dict } from './types';
 export const uz: Dict = {
-  title: 'AZICS — kamroq tashvish, ko‘proq ish.',
+  title: 'AZICS — g‘oyadan ishga tushirishgacha.',
   description: 'AZICS — O‘zbekistondagi biznes uchun mustaqil onlayn xizmatlar va buyurtma asosida dasturlash. Mehmonly, lnkr, Pulify. Azamat, Toshkent.',
   nav: { aria: 'Asosiy navigatsiya', home: 'AZICS — bosh sahifa', products: 'Mahsulotlar', services: 'Dasturlash', how: 'Qanday ishlayman', about: 'Men haqimda', faq: 'FAQ', message: 'Yozish', langAria: 'Til' },
-  hero: { eyebrow: 'Mustaqil mahsulotlar · Toshkent, UZ', h1: ['Kamroq', 'tashvish.', 'Ko‘proq', 'ish.'], copy: 'Men Azamatman. Avval mehmonxona sohasida ishlaganman, hozir 6 yildan ortiq tajribaga ega dasturiy ta’minot muhandisiman. O‘zbekistondagi biznes uchun o‘z onlayn xizmatlarimni yarataman va tizimlar ishlab chiqaman — g‘oyadan ishga tushirishgacha, o‘zim.', products: 'Mahsulotlar', services: 'Buyurtma asosida', telegram: 'Telegramda yozish', artAria: 'Mehmonly xonalar jadvali va mehmonxona kalit-kartasi tasviri', artLabel: ['FIG. 01 / MEHMONLY', 'INTERFEYS · KONSEPT'], artFoot: '01 — VA’DA EMAS, MAHSULOT' },
-  status: { made: 'O‘zbekistonda yaratilgan', founder: 'asoschi / to‘g‘ridan-to‘g‘ri aloqa', products: 'mahsulot / 01 rejada' },
+  hero: { eyebrow: 'Mustaqil mahsulotlar · Toshkent, UZ', h1: ['G‘oyadan', 'boshlab', 'ishga', 'tushirishgacha.'], copy: 'Men Azamatman. Avval mehmonxona sohasida ishlaganman, hozir 6 yildan ortiq tajribaga ega dasturiy ta’minot muhandisiman. O‘zbekistondagi biznes uchun o‘z onlayn xizmatlarimni yarataman va tizimlar ishlab chiqaman — boshidan oxirigacha, o‘zim.', products: 'Mahsulotlar', services: 'Buyurtma asosida', telegram: 'Telegramda yozish', artAria: 'Mehmonly xonalar jadvali va mehmonxona kalit-kartasi tasviri', artLabel: ['FIG. 01 / MEHMONLY', 'INTERFEYS · KONSEPT'], artFoot: '01 — VA’DA EMAS, MAHSULOT' },
+  status: { made: 'O‘zbekistonda yaratilgan', founder: 'asoschi / to‘g‘ridan-to‘g‘ri aloqa', products: 'mahsulot' },
   board: { title: 'Xonalar jadvali', today: 'Bugun', rooms: 'Jadval', guests: 'Mehmonlar', payments: 'To‘lovlar', settings: 'Sozlamalar', month: 'Dekabr', guest: 'Mehmon' },
   prod: {
     eyebrow: '01 / AZICS mahsulotlari', h2: ['Ishlash uchun', 'yaratilgan.'], lead: 'Uch xil vazifa. Bitta yondashuv: soddalik, tushunarli interfeys va birinchi kundan foyda.',
     mehmonly: { idx: '01 / HOSPITALITY SOFTWARE', text: 'Kichik mehmonxonalar, mehmon uylari va xostellar uchun bulutli PMS. Xonalar, mehmonlar, bronlar va hisob-kitoblar — bir joyda.', chips: ['Ikki marta bronsiz jadval', 'Day use', 'Mehmon hisobi UZSda', 'Turistik yig‘im', 'Bir nechta obyekt', 'Rollar va 2FA'], cta: 'Demoni sinab ko‘rish', meta: '10 tagacha xona bepul · ro‘yxatdan o‘tmasdan demo', label: ['ROOM OVERVIEW', 'UI CONCEPT'] },
     lnkr: { idx: '02 / LINK IN BIO', text: 'Barcha havolalaringiz uchun bitta manzil. Instagram va Telegram uchun analitikali sahifa, UZ, RU va EN tillarida.', chips: ['O‘z manzilingiz', 'Analitika', '3 til'], cta: 'Manzilni band qilish', aria: 'Havolalar sahifasi va analitika konsepti', biz: 'Sizning biznesingiz', links: ['Xizmatlarimiz', 'Telegram', 'Instagram'], clicks: 'O‘tishlar / namuna' },
     pulify: { idx: '03 / PERSONAL FINANCE', text: 'Pul hisobi to‘g‘ridan-to‘g‘ri Telegramda. Humo va Uzcard SMSlaridan operatsiyalar, byudjetlar va umumiy oilaviy hamyon.', chips: ['UZS / USD', 'Oilaviy hamyon', 'Excel', 'Free + Pro'], cta: 'Botni ochish', aria: 'Pulify moliya boti konsepti', bot: 'bot', wallet: 'Hamyon · namuna', available: 'Mavjud', balance: '3 450 000 so‘m', added: 'Xarajat qo‘shildi: 85 000 so‘m', cat: 'Oziq-ovqat · Uzcard', actions: ['Hamyonlar', 'Hisobotlar', 'Byudjet'] },
-    soon: { idx: '04 / ISHLAB CHIQILMOQDA', title: 'B2B Travel Booking', text: 'Turizm biznesi uchun yangi bron qilish xizmati.', cta: 'Ishga tushishi haqida bilish' },
   },
   svc: {
     eyebrow: '02 / Biznes uchun dasturlash', h2: ['G‘oyadan', 'ishlaydigan tizimgacha.'], lead: 'O‘z mahsulotlarimdagi yondashuv — sizning vazifangiz uchun.',
