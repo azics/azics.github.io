@@ -1,9 +1,9 @@
 import type { Dict } from './types';
 export const en: Dict = {
-  title: 'AZICS — less routine, more done.',
+  title: 'AZICS — from idea to launch.',
   description: 'AZICS — independent software products and custom development for businesses in Uzbekistan. Mehmonly, lnkr, Pulify. Built by Azamat in Tashkent.',
   nav: { aria: 'Main navigation', home: 'AZICS home', products: 'Products', services: 'Development', how: 'How I work', about: 'About', faq: 'FAQ', message: 'Message me', langAria: 'Language' },
-  hero: { eyebrow: 'Independent products · Tashkent, UZ', h1: ['Less', 'routine.', 'More', 'done.'], copy: "I'm Azamat. A former hotelier, now a software engineer with 6+ years of experience. I build my own online products and custom systems for businesses in Uzbekistan, on my own, from idea to launch.", products: 'Products', services: 'Custom development', telegram: 'Message me on Telegram', artAria: 'Illustration of the Mehmonly room grid and a hotel key card', artLabel: ['FIG. 01 / MEHMONLY', 'INTERFACE · CONCEPT'], artFoot: '01 — A PRODUCT, NOT A PROMISE' },
+  hero: { eyebrow: 'Independent products · Tashkent, UZ', h1: ['From', 'idea', 'to', 'launch.'], copy: "I'm Azamat. A former hotelier, now a software engineer with 6+ years of experience. I build my own online products and custom systems for businesses in Uzbekistan, on my own, end to end.", products: 'Products', services: 'Custom development', telegram: 'Message me on Telegram', artAria: 'Illustration of the Mehmonly room grid and a hotel key card', artLabel: ['FIG. 01 / MEHMONLY', 'INTERFACE · CONCEPT'], artFoot: '01 — A PRODUCT, NOT A PROMISE' },
   status: { made: 'Made in Uzbekistan', founder: 'founder / direct contact', products: 'products' },
   board: { title: 'Room grid', today: 'Today', rooms: 'Rooms', guests: 'Guests', payments: 'Payments', settings: 'Settings', month: 'December', guest: 'Guest' },
   prod: {

@@ -1,9 +1,9 @@
 import type { Dict } from './types';
 export const uz: Dict = {
-  title: 'AZICS — kamroq tashvish, ko‘proq ish.',
+  title: 'AZICS — g‘oyadan ishga tushirishgacha.',
   description: 'AZICS — O‘zbekistondagi biznes uchun mustaqil onlayn xizmatlar va buyurtma asosida dasturlash. Mehmonly, lnkr, Pulify. Azamat, Toshkent.',
   nav: { aria: 'Asosiy navigatsiya', home: 'AZICS — bosh sahifa', products: 'Mahsulotlar', services: 'Dasturlash', how: 'Qanday ishlayman', about: 'Men haqimda', faq: 'FAQ', message: 'Yozish', langAria: 'Til' },
-  hero: { eyebrow: 'Mustaqil mahsulotlar · Toshkent, UZ', h1: ['Kamroq', 'tashvish.', 'Ko‘proq', 'ish.'], copy: 'Men Azamatman. Avval mehmonxona sohasida ishlaganman, hozir 6 yildan ortiq tajribaga ega dasturiy ta’minot muhandisiman. O‘zbekistondagi biznes uchun o‘z onlayn xizmatlarimni yarataman va tizimlar ishlab chiqaman — g‘oyadan ishga tushirishgacha, o‘zim.', products: 'Mahsulotlar', services: 'Buyurtma asosida', telegram: 'Telegramda yozish', artAria: 'Mehmonly xonalar jadvali va mehmonxona kalit-kartasi tasviri', artLabel: ['FIG. 01 / MEHMONLY', 'INTERFEYS · KONSEPT'], artFoot: '01 — VA’DA EMAS, MAHSULOT' },
+  hero: { eyebrow: 'Mustaqil mahsulotlar · Toshkent, UZ', h1: ['G‘oyadan', 'boshlab', 'ishga', 'tushirishgacha.'], copy: 'Men Azamatman. Avval mehmonxona sohasida ishlaganman, hozir 6 yildan ortiq tajribaga ega dasturiy ta’minot muhandisiman. O‘zbekistondagi biznes uchun o‘z onlayn xizmatlarimni yarataman va tizimlar ishlab chiqaman — boshidan oxirigacha, o‘zim.', products: 'Mahsulotlar', services: 'Buyurtma asosida', telegram: 'Telegramda yozish', artAria: 'Mehmonly xonalar jadvali va mehmonxona kalit-kartasi tasviri', artLabel: ['FIG. 01 / MEHMONLY', 'INTERFEYS · KONSEPT'], artFoot: '01 — VA’DA EMAS, MAHSULOT' },
   status: { made: 'O‘zbekistonda yaratilgan', founder: 'asoschi / to‘g‘ridan-to‘g‘ri aloqa', products: 'mahsulot' },
   board: { title: 'Xonalar jadvali', today: 'Bugun', rooms: 'Jadval', guests: 'Mehmonlar', payments: 'To‘lovlar', settings: 'Sozlamalar', month: 'Dekabr', guest: 'Mehmon' },
   prod: {
