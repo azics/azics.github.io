@@ -4,14 +4,13 @@ export const en: Dict = {
   description: 'AZICS — independent software products and custom development for businesses in Uzbekistan. Mehmonly, lnkr, Pulify. Built by Azamat in Tashkent.',
   nav: { aria: 'Main navigation', home: 'AZICS home', products: 'Products', services: 'Development', how: 'How I work', about: 'About', faq: 'FAQ', message: 'Message me', langAria: 'Language' },
   hero: { eyebrow: 'Independent products · Tashkent, UZ', h1: ['Less', 'routine.', 'More', 'done.'], copy: "I'm Azamat. A former hotelier, now a software engineer with 6+ years of experience. I build my own online products and custom systems for businesses in Uzbekistan, on my own, from idea to launch.", products: 'Products', services: 'Custom development', telegram: 'Message me on Telegram', artAria: 'Illustration of the Mehmonly room grid and a hotel key card', artLabel: ['FIG. 01 / MEHMONLY', 'INTERFACE · CONCEPT'], artFoot: '01 — A PRODUCT, NOT A PROMISE' },
-  status: { made: 'Made in Uzbekistan', founder: 'founder / direct contact', products: 'products / 01 in progress' },
+  status: { made: 'Made in Uzbekistan', founder: 'founder / direct contact', products: 'products' },
   board: { title: 'Room grid', today: 'Today', rooms: 'Rooms', guests: 'Guests', payments: 'Payments', settings: 'Settings', month: 'December', guest: 'Guest' },
   prod: {
     eyebrow: '01 / AZICS products', h2: ['Built', 'to work.'], lead: 'Three different problems. One approach: simplicity, a clear interface and value from day one.',
     mehmonly: { idx: '01 / HOSPITALITY SOFTWARE', text: 'Cloud PMS for small hotels, guest houses and hostels. Rooms, guests, bookings and payments in one place.', chips: ['No double bookings', 'Day use', 'Guest folio in UZS', 'Tourist tax', 'Multiple properties', 'Roles and 2FA'], cta: 'Try the demo', meta: 'Free up to 10 rooms · demo without sign-up', label: ['ROOM OVERVIEW', 'UI CONCEPT'] },
     lnkr: { idx: '02 / LINK IN BIO', text: 'One address for all your links. A page for Instagram and Telegram with analytics, in Uzbek, Russian and English.', chips: ['Your own address', 'Analytics', '3 languages'], cta: 'Claim your address', aria: 'Concept of a link page with analytics', biz: 'Your business', links: ['Our services', 'Telegram', 'Instagram'], clicks: 'Clicks / sample' },
     pulify: { idx: '03 / PERSONAL FINANCE', text: 'Money tracking right inside Telegram. Transactions from Humo and Uzcard SMS, budgets and a shared family wallet.', chips: ['UZS / USD', 'Family wallet', 'Excel', 'Free + Pro'], cta: 'Open the bot', aria: 'Concept of the Pulify finance bot', bot: 'bot', wallet: 'Wallet · sample', available: 'Available', balance: '3,450,000 UZS', added: 'Expense added: 85,000 UZS', cat: 'Groceries · Uzcard', actions: ['Wallets', 'Reports', 'Budget'] },
-    soon: { idx: '04 / IN DEVELOPMENT', title: 'B2B Travel Booking', text: 'A new booking service for the travel industry.', cta: 'Get notified' },
   },
   svc: {
     eyebrow: '02 / Development for business', h2: ['From idea to', 'a working system.'], lead: 'The same approach as my own products, applied to your problem.',
