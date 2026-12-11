@@ -31,7 +31,7 @@ export const en: Dict = {
   about: { eyebrow: '04 / Behind AZICS', h2: ['Azamat.', 'Hotelier, then engineer.'], text: "I don't invent business problems at a desk. I solved them first in the hotel business, then started building software for them. Today I combine 6+ years of engineering experience with independent product work.", path: [
     { title: '30-bed hostel', text: 'Co-founded and ran a hostel near Tashkent airport.' },
     { title: 'Hotel and country houses', text: 'Managed a hotel of about 60 rooms and countryside properties.' },
-    { title: 'Engineer at Ucell', text: 'Working with enterprise systems in telecom.' },
+    { title: 'Software engineer', text: 'Working with enterprise systems in telecom.' },
     { title: 'AZICS / independent products', text: 'Designing, building and supporting my own services.' },
   ] },
   consult: { eyebrow: '05 / Got a task?', h2: "Let's figure it out.", text: "Free consultation: tell me about your business, your routine or your problem. We'll see whether one of my products fits, you need custom development, or another solution is better.", cta: 'Discuss on Telegram' },

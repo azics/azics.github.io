@@ -31,7 +31,7 @@ export const uz: Dict = {
   about: { eyebrow: '04 / AZICS ortida kim', h2: ['Azamat.', 'Mehmonxonachi, keyin muhandis.'], text: 'Men biznes muammolarini stol ortida o‘ylab topmayman. Avval ularni mehmonxona biznesida o‘zim hal qilganman, keyin ular uchun dasturiy yechimlar yarata boshladim. Bugun 6 yildan ortiq muhandislik tajribasini mustaqil ishlab chiqish bilan birlashtiraman.', path: [
     { title: '30 o‘rinli xostel', text: 'Toshkent aeroporti yaqinidagi xostelning hammuassisi va boshqaruvchisi.' },
     { title: 'Mehmonxona va dala hovlilar', text: 'Taxminan 60 xonali mehmonxona va shahar tashqarisidagi obyektlarni boshqarganman.' },
-    { title: 'Ucellda muhandis', text: 'Telekom sohasida korporativ tizimlar bilan ishlayman.' },
+    { title: 'Dasturiy ta’minot muhandisi', text: 'Telekom sohasida korporativ tizimlar bilan ishlayman.' },
     { title: 'AZICS / mustaqil mahsulotlar', text: 'O‘z xizmatlarimni loyihalayman, ishlab chiqaman va qo‘llab-quvvatlayman.' },
   ] },
   consult: { eyebrow: '05 / Vazifa bormi?', h2: 'Keling, birga ko‘ramiz.', text: 'Bepul maslahat: biznesingiz, takroriy ishlar yoki muammongiz haqida aytib bering. Mahsulotlarimdan biri mos keladimi, sizga maxsus dasturlash kerakmi yoki boshqa yechim yaxshiroqmi — muhokama qilamiz.', cta: 'Telegramda muhokama qilish' },
